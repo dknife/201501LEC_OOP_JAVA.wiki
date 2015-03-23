@@ -15,12 +15,14 @@
 
 [강의 1 - 자바 소개와 Eclipse 설치] (https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/01_JavaIntro.pdf)
 
-[강의 2 - 자바 기본 프로그래밍](http://210.110.195.15/attachments/download/137/02_JavaBasicProgramming.pdf)
+[강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/02_JavaBasicProgramming.pdf)
 
-[강의 3 - 반복문, 배열, 예외처리](http://210.110.195.15/attachments/download/138/03_LoopArrayException.pdf)
+[강의 3 - 반복문, 배열, 예외처리](https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/03_LoopArrayException.pdf)
 
-"강의 4 - 클래스와 객체의 이해":
-"강의 5 - 상속의 이해":
+[강의 4 - 클래스와 객체의 이해] (https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/04_ClassAndInstance.pdf)
+
+[강의 5 - 상속의 이해] (https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/05_InheritancePolymorphism.pdf)
+
 "강의 6 - 패키지":
 "강의 7 - 제너릭과 컬렉션":
 "강의 8 - 중간고사":
