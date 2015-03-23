@@ -1,1 +1,4 @@
-Welcome to the javaLecture wiki!
+2015년 1학기 동명대학교 게임공학과 - 객체지향 프로그래밍 (Java) 수업
+=====
+
+
