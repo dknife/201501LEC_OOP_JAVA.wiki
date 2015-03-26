@@ -15,8 +15,6 @@
 #### 강의 노트 
 
 [강의 1 - 자바 소개와 Eclipse 설치] 
-(https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/01_JavaIntro.pdf)
-
 (https://github.com/dknife/201501LEC_OOP_JAVA/raw/master/LectureNotes/01_JavaIntro.pdf)
 
 [강의 2 - 자바 기본 프로그래밍](https://github.com/dknife/201501LEC_OOP_JAVA/raw/master/LectureNotes/02_JavaBasicProgramming.pdf)
