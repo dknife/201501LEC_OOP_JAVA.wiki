@@ -44,7 +44,7 @@
 
 [강의 15 - 기말고사]
 
-[참고자료 1 - 고급 스윙 활용](https://github.com/dknife/201501LEC_OOP_JAVA/raw/master/LectureNotes/14_AdvancedSwing.pdf)
+[참고자료 1 - 고급 스윙 활용](https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/LectureNotes/14_AdvancedSwing.pdf)
 
 [참고자료 2 - 애플릿과 멀티미디어](https://github.com/dknife/201501LEC_OOP_JAVA/raw/master/LectureNotes/15_AppletAndMultimedia.pdf)
 
