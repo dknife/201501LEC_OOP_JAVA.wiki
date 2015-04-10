@@ -1,4 +1,4 @@
-<a href="https://sites.google.com/site/tugamekang/project-updates/home">강영민 홈페이지</a>
+<h1><a href="https://sites.google.com/site/tugamekang/project-updates/home">강영민 홈페이지</a></h1>
 
 ###2015-1학기 동명대학교 게임공학과
 
