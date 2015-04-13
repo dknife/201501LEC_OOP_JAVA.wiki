@@ -1,7 +1,5 @@
 <h2><a href="https://sites.google.com/site/tugamekang/project-updates/home">강영민 홈페이지로 돌아가기</a></h2>
 
-<iframe src="https://docs.google.com/forms/d/1gvTqBN2BJ6Yn4KlTQ1sdDT1hbgiJYeAxrFUS-F4ivHk/viewform?embedded=true" width="760" height="500" frameborder="0" marginheight="0" marginwidth="0">Loading...</iframe>
-
 ###2015-1학기 동명대학교 게임공학과
 
 ###객체지향 프로그래밍 (Java) 수업
