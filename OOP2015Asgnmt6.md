@@ -1,3 +1,5 @@
+![Logo Image](https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/images/moonPhase.PNG)
+
 ```java
 import java.awt.*;
 import javax.swing.*;
