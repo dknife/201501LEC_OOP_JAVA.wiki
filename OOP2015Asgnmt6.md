@@ -86,4 +86,4 @@ public class appletTest extends JApplet {
 }
 ```
 
-[Source at GitHub](https://github.com/dknife/201501LEC_OOP_JAVA/tree/master/Ex6_1_ClassCompare)
+[Source at GitHub](https://github.com/dknife/201501LEC_OOP_JAVA/tree/master/Ex00_Applet/src)
