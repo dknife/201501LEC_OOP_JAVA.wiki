@@ -112,6 +112,7 @@
 
 [[OOP2015실습10-2|OOP2015실습10-2]] KeyEvent 2 (방향키로 레이블 위치 조정하기)
 
+<img src=https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/images/SwingEx.PNG width=100>
 [[OOP2015실습10-3|OOP2015실습10-3]] 다양한 버튼과 컴포넌트 공통 메소드 사용하기
 
 ------------------
