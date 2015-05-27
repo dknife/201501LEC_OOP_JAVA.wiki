@@ -120,7 +120,7 @@
 
 [[OOP2015실습11-1|OOP2015실습11-1]] 이미지 레이블 띄우기
 
-
+<img src=https://github.com/dknife/201501LEC_OOP_JAVA/blob/master/images/radioButtonEx.PNG width=100>
 [[OOP2015실습11-2|OOP2015실습11-2]] 라디오 버튼 선택에 따라 이미지가 표시되기
 
 ------------------
