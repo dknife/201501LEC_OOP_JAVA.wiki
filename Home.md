@@ -1,6 +1,7 @@
-<h2><a href="http://dknife.github.io">강영민 홈페이지로 돌아가기</a></h2>
+<h2><a href="https://github.com/dknife/dknife.github.io/wiki">강영민 홈페이지로 돌아가기</a></h2>
 
-###2015-1학기 동명대학교 게임공학과
+
+### 2015-1학기 동명대학교 게임공학과
 
 ###객체지향 프로그래밍 (Java) 수업
 --------------------------------
